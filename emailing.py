@@ -3,7 +3,7 @@ from email.message import EmailMessage
 import imghdr
 
 
-PASSWORD = "yddlksdhbrsyuvya"
+PASSWORD = ""
 FROM_EMAIL = "saarttech@gmail.com"
 TO_EMAIL = "saarttech@gmail.com"
 
